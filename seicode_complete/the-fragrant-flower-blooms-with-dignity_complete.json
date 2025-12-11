@@ -1,0 +1,261 @@
+{
+  "anime": {
+    "title": "The Fragrant Flower Blooms with Dignity",
+    "original_title": "The Fragrant Flower Blooms with Dignity",
+    "description": "When the intimidating Rintaro meets the open-minded Kaoruko, the unlikely duo grows closer. The issue? Their neighboring high schools hate each other.",
+    "poster_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//lxVEmUsZscXk3xyCg4V5FCbvliF.jpg",
+    "year": 2025,
+    "genres": "Animation / Drama",
+    "rating": 8.888,
+    "total_episodes": 13,
+    "duration": "24 dakika",
+    "studio": "Aniplex, Kodansha",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2025-07-06",
+    "homepage": "https://kaoruhana-anime.com",
+    "tmdb_id": 271607,
+    "mal_id": 59845,
+    "slug": "the-fragrant-flower-blooms-with-dignity"
+  },
+  "episodes": [
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/686a33278030e8a0276ede8a",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/687325eb4d266e43e822fd53",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/687c2319ac8efde0a8dfefc2",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 4,
+      "title": "Episode 4",
+      "description": "Episode 4",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/68851b3e7959f6da22488178",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 5,
+      "title": "Episode 5",
+      "description": "Episode 5",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/688ea642e9a4ec591b1a0ebc",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 6,
+      "title": "Episode 6",
+      "description": "Episode 6",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6897ba992b6c8a40dde15987",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 7,
+      "title": "Episode 7",
+      "description": "Episode 7",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/68a13186cc394bdbff51aac4",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 8,
+      "title": "Episode 8",
+      "description": "Episode 8",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/68aa71a8f7610871857b8d10",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 9,
+      "title": "Episode 9",
+      "description": "Episode 9",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/68b36507de99e6cf8d0967c8",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 10,
+      "title": "Episode 10",
+      "description": "Episode 10",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/68bd7923a5cf47d52bba9715",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 11,
+      "title": "Episode 11",
+      "description": "Episode 11",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/68cc2601651e2574e3fa7114",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 12,
+      "title": "Episode 12",
+      "description": "Episode 12",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/68cf27ee651e2574e3fa7139",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 13,
+      "title": "Episode 13",
+      "description": "Episode 13",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/68d851fef4be77412d824c9f",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:31.986885",
+  "source": "seicode-api"
+}

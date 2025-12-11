@@ -1,0 +1,1246 @@
+{
+  "anime": {
+    "title": "Kingdom",
+    "original_title": "Kingdom",
+    "description": "In the Warring States period, young orphan Xin vows to aid King Zheng of Qin in his quest to unify China by becoming a general himself.",
+    "poster_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//5CGM0vQpq0QBcslUXqoo0unlGPZ.jpg",
+    "year": 2012,
+    "genres": "Action & Adventure / Animation / Drama",
+    "rating": 7.6,
+    "total_episodes": 145,
+    "duration": "25 dakika",
+    "studio": "Pierrot, St.Signpost",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2012-06-04",
+    "homepage": "http://www9.nhk.or.jp/anime/kingdom/",
+    "tmdb_id": 46437,
+    "mal_id": 12031,
+    "slug": "kingdom"
+  },
+  "episodes": [
+    {
+      "season_number": 6,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1lUsC8BbrINVPtz9DexiAyRQ74-KrLB9r/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 6,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1Py8P2irXXzKf8rE1r2LCiK_W3NDZGBem/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6032106",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "dailymotion",
+          "video_url": "https://geo.dailymotion.com/player.html?video=x9s0swu",
+          "quality": "1080p",
+          "provider": "www.dailymotion.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9444183968287",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "mailru",
+          "video_url": "https://my.mail.ru/xmail.ru/seicodesubs/video/_myvideo/132.html",
+          "quality": "1080p",
+          "provider": "MailRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#99gpr&dl=1",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://www.mp4upload.com/d6nyeycq2tel",
+          "quality": "1080p",
+          "provider": "www.mp4upload.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/o9sw2zf7u3t4",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/bshlsparaak4.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/tkCx2M5bw",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/nq7ga4b9",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/ye0apymzc3er",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/40sz31kqc7vo",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 6,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1qPGhfptR18sNNn38HVxuTtohOkTj7rRD/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6037991",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9487189805599",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/0oqhidmui3wd",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/4wd6jxdk",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/VUXglsnCA",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#mmnbf",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/w0ehlsbathxa",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/emo7mgkrerri.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "dailymotion",
+          "video_url": "https://geo.dailymotion.com/player.html?video=x9sctuw",
+          "quality": "1080p",
+          "provider": "geo.dailymotion.com",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 6,
+      "episode_number": 4,
+      "title": "Episode 4",
+      "description": "Episode 4",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1rSvrMg7cqNxhatPRmSoEJ6BAtFFFQU4S/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6043503",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9533615114783",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#96buym&dl=1",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/1ihdf914jmpz",
+          "quality": "720p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/ffii18no927h.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/0cpn1941",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/3mUbwpNIP",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/ncjoawmztt4x",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/48y3ungzruzu",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 6,
+      "episode_number": 5,
+      "title": "Episode 5",
+      "description": "Episode 5",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/69075d79075ec504677be04e",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        },
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1JdoD9J9_nhK0sey6AjVMUjVXliSUj-Uy/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6048986",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9593637636639",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#8kkf1r&",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/osJu4tdri",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/vu6uhcs3",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/lukaw7zpsiev",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/jqjsv5cfyimm",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/9vcaaiu8xv5p.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/5ymbhoq9hzlp",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 6,
+      "episode_number": 6,
+      "title": "Episode 6",
+      "description": "Episode 6",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/10GVHpKGnniOFhT22mY5qYQ854UmDcSJQ/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6053747",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9644018567711",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#bf1z5p",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/teoqgojoe28n",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/r95v3cwpc9z5",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/jznlsyu5ry88.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/iac03i6p",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/k2c47M7iN",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 6,
+      "episode_number": 7,
+      "title": "Episode 7",
+      "description": "Episode 7",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1n1_vWusI4w0TipGnpTNaoTn-CRrsScmB/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6059393",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#gw8dsz",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/vomwatrnrm6c",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/kymoe7yth0kl.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/tbz7l8ct",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/uRhbw_8QI",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/z5xdfw2sdqxn",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/uyosqj2tammz",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 6,
+      "episode_number": 8,
+      "title": "Episode 8",
+      "description": "Episode 8",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/69263415c92cb306637339ac",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        },
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1SagAaJ6icQYYdoNKsnR3raRdpatpAgXc/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6065585",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9783303014943",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "dailymotion",
+          "video_url": "https://geo.dailymotion.com/player.html?video=x9ufoyw",
+          "quality": "1080p",
+          "provider": "www.dailymotion.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#tl5p9t",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/s2rtry1by2o6",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/gpgff6f7",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/RYPxeesE2",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/f8vd1rjdjcn7.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 6,
+      "episode_number": 9,
+      "title": "Episode 9",
+      "description": "Episode 9",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1FGqPQ9TmHx5uH326ET1t7xtTA99QE72M/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6069664",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "dailymotion",
+          "video_url": "https://geo.dailymotion.com/player.html?video=x9usvo0",
+          "quality": "1080p",
+          "provider": "www.dailymotion.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#aszxzb",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/5pjssyhc8zhc",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/scuvjxwt832x",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/d2s8v9jj29f7.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/oua73bhe",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/1fM6SgEp3",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/sxfgnffimeqk",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/692dfe0b993dddfb572df1dc",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 6,
+      "episode_number": 10,
+      "title": "Episode 10",
+      "description": "Episode 10",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1-xn0ZMQn100ANY6yl5EVQ3X0ShBue_UO/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9941751171615",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6073495",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#cmtpbw",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/noi6eqbnr1q6",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/al5q23nzp212.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/e4drls5x",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/Vo87y2L2_",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/mutfytpester",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/jrf98ewxtd4a",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 5,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/187tnym4Z1lCjIZndRsPrhaLh3SL4xZgj/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6073512",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9942088813087",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/92relwj4qkup",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#gwoe66",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/-B1XF4oHv",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/a23jwlbl",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/uah65y55zgut.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/rsbmijozwlpf",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 5,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1xoA4J71bYBUu4iaGCoak-xwBH50w8jLj/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6073517",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/mfm0oqgsws1q",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/h8xmgmwnknhk.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#xuv3x3",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/gvxiip9k",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/m6A1sZiLhN",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9942116403743",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 5,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1OstXp6ImWps5gRsoACDtyEJZ8IXkUQB3/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9942136982047",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6073521",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/644bv0um995j",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#xuvbtb",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/s3ps1fnilo7y.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://www.mp4upload.com/j0m0m4lgbgp1",
+          "quality": "1080p",
+          "provider": "www.mp4upload.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/tYFbQgXiV",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/shfo4k9v",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/uibcyl3xbdyv",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/hsmlys5v7gic",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 5,
+      "episode_number": 4,
+      "title": "Episode 4",
+      "description": "Episode 4",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1xdUqqlFvdgKX2sE-F__GvM5CdTU2tL1y/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6073523",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9942166014495",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#nqarqu",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/ia482y6ogc6y",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/4t0lrgzy",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/RNPrDACUQ",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/ibznyrj4z9t4",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/k5m57yrf6mkl.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 5,
+      "episode_number": 5,
+      "title": "Episode 5",
+      "description": "Episode 5",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1vBiFL9qh-tlPvbkMWNCsh4vWRu0alRCP/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6073526",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9942197275167",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#yt53t6",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/ydoja80zyc7e",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/ocjcjwre",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/qz7fRRYDU",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/zmumq2ukbfhq",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/kg0deyidiul2.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 5,
+      "episode_number": 6,
+      "title": "Episode 6",
+      "description": "Episode 6",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//dehuJJkKo50nYvCYppigrWejqLe.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1W26Y6xlF6e-O_JTK2w9SkpNnk0zjmaGg/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6073527",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#bfkxfr",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/pwbez7o8mm9o",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/sra6hpef8f1g.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/sxib3ea9",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://www.mp4upload.com/h2xhymdvrurh",
+          "quality": "1080p",
+          "provider": "www.mp4upload.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/BuvXvT5fz",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/7itzxwzi7uwo",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:34.026549",
+  "source": "seicode-api"
+}

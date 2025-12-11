@@ -1,0 +1,243 @@
+{
+  "anime": {
+    "title": "Headhunted to Another World: From Salaryman to Big Four!",
+    "original_title": "Headhunted to Another World: From Salaryman to Big Four!",
+    "description": "In an alternate fantasy world, the Demon King reigns with a formidable army led by his Four Heavenly Kings. One happens to be Uchimura Denosuke, a normal salaryman unexpectedly plucked from his mundane life by the Demon King himself. But even in this new realm, Uchimura is bestowed no particular powers. Can he survive treacherous missions with only the knowledge of an office worker?",
+    "poster_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//kEhka30yogwEZcQCq0atXHzgVLe.jpg",
+    "year": 2025,
+    "genres": "Animation / Sci-Fi & Fantasy / Action & Adventure / Comedy",
+    "rating": 6.1,
+    "total_episodes": 12,
+    "duration": "276 dakika",
+    "studio": "GEEKTOYS, CompTown",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2025-01-06",
+    "homepage": "https://salaryman-big4.com",
+    "tmdb_id": 259559,
+    "mal_id": 59349,
+    "slug": "headhunted-to-another-world-from-salaryman-to-big-four"
+  },
+  "episodes": [
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6777172cc88ed221efe34a0d?vid=699867",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6789ef7f229acb4e3ba9eb18?vid=701674",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6789f01b229acb4e3ba9eb19?vid=701677",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 4,
+      "title": "Episode 4",
+      "description": "Episode 4",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/678e847a3fc220ae11153826?vid=702344",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 5,
+      "title": "Episode 5",
+      "description": "Episode 5",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67983445f1a64deeee786389?vid=703397",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 6,
+      "title": "Episode 6",
+      "description": "Episode 6",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67a14c76b00f138db1d44cb3?vid=704195",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 7,
+      "title": "Episode 7",
+      "description": "Episode 7",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67aa6c2eb00f138db1d44d65?vid=704855",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 8,
+      "title": "Episode 8",
+      "description": "Episode 8",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67b3b403a73821dd0edc80d9?vid=705905",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 9,
+      "title": "Episode 9",
+      "description": "Episode 9",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67bcd42d2dfeb3af499f873a?vid=707158",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 10,
+      "title": "Episode 10",
+      "description": "Episode 10",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67c618dc47b862535fe05ddf?vid=709335",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 11,
+      "title": "Episode 11",
+      "description": "Episode 11",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67cf540b47b862535fe05ee2?vid=710117",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 12,
+      "title": "Episode 12",
+      "description": "Episode 12",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//jn74fTmDPlQLyHyhhErM82WqTlD.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67d88c6c47b862535fe06038?vid=711149",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:16.478963",
+  "source": "seicode-api"
+}

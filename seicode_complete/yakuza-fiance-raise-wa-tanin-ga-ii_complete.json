@@ -1,0 +1,81 @@
+{
+  "anime": {
+    "title": "Yakuza Fiancé: Raise wa Tanin ga Ii",
+    "original_title": "Yakuza Fiancé: Raise wa Tanin ga Ii",
+    "description": "Yoshino’s engagement is far from a dream come true. Her grandfather, head of the largest yakuza group in Kansai, has arranged her marriage to Kirishima, grandson of the Miyama Clan leader, as part of a truce. To Yoshino’s surprise, Kirishima seems kind and charming for a yakuza member. But his warm facade only serves to mask a dark and dangerous truth.",
+    "poster_url": "https://image.tmdb.org/t/p/original//nAlMjm8CIPCiKGP2iCiKbXqEokI.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//aPTv9g4rI31AjcSKoj1CxxfE57b.jpg",
+    "year": 2024,
+    "genres": "Animation / Crime / Comedy / Drama",
+    "rating": 7.7,
+    "total_episodes": 12,
+    "duration": "24 dakika",
+    "studio": "Studio Deen, Pony Canyon",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2024-10-07",
+    "homepage": "https://raisewataningaii.com/",
+    "tmdb_id": 259787,
+    "mal_id": 56964,
+    "slug": "yakuza-fiance-raise-wa-tanin-ga-ii"
+  },
+  "episodes": [
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//nAlMjm8CIPCiKGP2iCiKbXqEokI.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/670477ae5052657a1efb1a0c?vid=688375",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//nAlMjm8CIPCiKGP2iCiKbXqEokI.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67139e0175d18175dc0e5773?vid=690393",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//nAlMjm8CIPCiKGP2iCiKbXqEokI.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/680180fe560e2c5569b02aae?vid=715525",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:43.180066",
+  "source": "seicode-api"
+}

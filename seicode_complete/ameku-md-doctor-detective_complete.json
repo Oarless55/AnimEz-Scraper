@@ -1,0 +1,243 @@
+{
+  "anime": {
+    "title": "Ameku M.D.: Doctor Detective",
+    "original_title": "Ameku M.D.: Doctor Detective",
+    "description": "Ten’ikai General Hospital’s Supervisory Department of Diagnostic Pathology handles cases other physicians deem too difficult to treat. It’s also where bizarre mysteries surface, from unexplained illnesses to strange murders even the police can’t solve. At the center of it all is Takao Ameku, a brilliant doctor determined to reveal the shocking truth behind these anomalies.",
+    "poster_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//oBYKvW0VS1L3Gfr81VoJgeK7jzo.jpg",
+    "year": 2025,
+    "genres": "Animation / Mystery",
+    "rating": 7.543,
+    "total_episodes": 12,
+    "duration": "24 dakika",
+    "studio": "project No.9, Aniplex",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2025-01-02",
+    "homepage": "https://atdk-a.com",
+    "tmdb_id": 250994,
+    "mal_id": 58600,
+    "slug": "ameku-md-doctor-detective"
+  },
+  "episodes": [
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6776f3dbc88ed221efe34a0a?vid=699851",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67790c3cc88ed221efe34a4d?vid=700038",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/677fcbbf977272eda6ff521a?vid=700466",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 4,
+      "title": "Episode 4",
+      "description": "Episode 4",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67915c071818bdd00c4a2e52?vid=702733",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 5,
+      "title": "Episode 5",
+      "description": "Episode 5",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1HZpaObYjbHljDxqRrqBh49SLSzQCjd-t/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 6,
+      "title": "Episode 6",
+      "description": "Episode 6",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67a3ed45b00f138db1d44cf0?vid=704355",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 7,
+      "title": "Episode 7",
+      "description": "Episode 7",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67b70b609e894fd0e1047c4f?vid=706213",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 8,
+      "title": "Episode 8",
+      "description": "Episode 8",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67bfa224b8d8a90d4d0bef2d?vid=708457",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 9,
+      "title": "Episode 9",
+      "description": "Episode 9",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67c9992047b862535fe05e0c?vid=709462",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 10,
+      "title": "Episode 10",
+      "description": "Episode 10",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67dc32f947b862535fe0608b?vid=711396",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 11,
+      "title": "Episode 11",
+      "description": "Episode 11",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6812afdcf8146af586df9cdb?vid=717214",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 12,
+      "title": "Episode 12",
+      "description": "Episode 12",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/68389b8df8146af586df9f9f?vid=719698",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:45.195219",
+  "source": "seicode-api"
+}

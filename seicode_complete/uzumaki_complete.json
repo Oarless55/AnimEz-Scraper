@@ -1,0 +1,99 @@
+{
+  "anime": {
+    "title": "Uzumaki",
+    "original_title": "Uzumaki",
+    "description": "Kirie tries to escape from her town Kurouzu-cho, where the residents get obsessed with spirals due to an unexplained curse.",
+    "poster_url": "https://image.tmdb.org/t/p/original//wtQIgqEQEIQnNqLVGTShUf7qLap.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//iKfYhpMqcpJgXqciWZOIZRRJDF6.jpg",
+    "year": 2024,
+    "genres": "Animation / Mystery",
+    "rating": 7.008,
+    "total_episodes": 4,
+    "duration": "24 dakika",
+    "studio": "Williams Street, Production I.G",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2024-09-29",
+    "homepage": "https://www.adultswim.com/videos/uzumaki",
+    "tmdb_id": 93241,
+    "mal_id": 40333,
+    "slug": "uzumaki"
+  },
+  "episodes": [
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//wtQIgqEQEIQnNqLVGTShUf7qLap.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/66f939a1e72044d29dc1f084?vid=686003",
+          "quality": "720p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//wtQIgqEQEIQnNqLVGTShUf7qLap.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67028ffa5052657a1efb197a?vid=687822",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//wtQIgqEQEIQnNqLVGTShUf7qLap.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/670b7496d807179701c4040f?vid=689391",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 4,
+      "title": "Episode 4",
+      "description": "Episode 4",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//wtQIgqEQEIQnNqLVGTShUf7qLap.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/671bedf1e4a2ae40fb239f0f?vid=690842",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:23.725293",
+  "source": "seicode-api"
+}

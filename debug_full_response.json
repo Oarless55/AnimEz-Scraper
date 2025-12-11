@@ -1,0 +1,169 @@
+{
+  "pictures": {
+    "banner": "https://image.tmdb.org/t/p/original//lxVEmUsZscXk3xyCg4V5FCbvliF.jpg",
+    "avatar": "https://image.tmdb.org/t/p/original//g1sYAQt0OeCxzyfagSEqxUlsLnt.jpg"
+  },
+  "_id": "68dffdcedb17e604450941fa",
+  "type": "tv",
+  "numberOfEpisodes": 13,
+  "numberOfSeasons": 1,
+  "slug": "the-fragrant-flower-blooms-with-dignity",
+  "adult": false,
+  "episodeRuntime": 24,
+  "firstAirDate": "2025-07-06",
+  "lastAirDate": "2025-09-28",
+  "keywords": [
+    "romance",
+    "based on manga",
+    "shounen",
+    "anime",
+    "japanese high school",
+    "romantic"
+  ],
+  "genres": [
+    "Animation",
+    "Drama"
+  ],
+  "tmdbID": 271607,
+  "malIDs": [
+    59845
+  ],
+  "english": "The Fragrant Flower Blooms with Dignity",
+  "homepage": "https://kaoruhana-anime.com",
+  "summary": "When the intimidating Rintaro meets the open-minded Kaoruko, the unlikely duo grows closer. The issue? Their neighboring high schools hate each other.",
+  "productionCompanies": [
+    {
+      "id": 2883,
+      "logo_path": "/rDYExnBV61jGQnkhVVrPN4Yl7O1.png",
+      "name": "Aniplex",
+      "origin_country": "JP"
+    },
+    {
+      "id": 59118,
+      "logo_path": "/9nTCEBgGaaI5swkv8gy2vny0Mb5.png",
+      "name": "Kodansha",
+      "origin_country": "JP"
+    },
+    {
+      "id": 121589,
+      "logo_path": "/kZvTniBgpTzAThHCa0OZ1FJtRjy.png",
+      "name": "CloverWorks",
+      "origin_country": "JP"
+    },
+    {
+      "id": 157002,
+      "logo_path": "/hSdroyVthq3CynxTIIY7lnS8w1.png",
+      "name": "Tokyo MX",
+      "origin_country": "JP"
+    },
+    {
+      "id": 118502,
+      "logo_path": "/JQ5bx6n7Qmdmyqz6sqjo5Fz2iR.png",
+      "name": "BS11",
+      "origin_country": "JP"
+    },
+    {
+      "id": 3466,
+      "logo_path": "/lmCg0zarmM52wrmsZRUY0QlPKLh.png",
+      "name": "movic",
+      "origin_country": "JP"
+    },
+    {
+      "id": 155895,
+      "logo_path": "/dNMamk3HuwfGMIhaso8VJdcT4aX.png",
+      "name": "Marui Group",
+      "origin_country": "JP"
+    }
+  ],
+  "tmdbScore": 8.888,
+  "seasons": [
+    {
+      "season_number": 1,
+      "episodes": [
+        {
+          "episode_number": 1,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/686a33278030e8a0276ede8a"
+          }
+        },
+        {
+          "episode_number": 2,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/687325eb4d266e43e822fd53"
+          }
+        },
+        {
+          "episode_number": 3,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/687c2319ac8efde0a8dfefc2"
+          }
+        },
+        {
+          "episode_number": 4,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/68851b3e7959f6da22488178"
+          }
+        },
+        {
+          "episode_number": 5,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/688ea642e9a4ec591b1a0ebc"
+          }
+        },
+        {
+          "episode_number": 6,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/6897ba992b6c8a40dde15987"
+          }
+        },
+        {
+          "episode_number": 7,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/68a13186cc394bdbff51aac4"
+          }
+        },
+        {
+          "episode_number": 8,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/68aa71a8f7610871857b8d10"
+          }
+        },
+        {
+          "episode_number": 9,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/68b36507de99e6cf8d0967c8"
+          }
+        },
+        {
+          "episode_number": 10,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/68bd7923a5cf47d52bba9715"
+          }
+        },
+        {
+          "episode_number": 11,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/68cc2601651e2574e3fa7114"
+          }
+        },
+        {
+          "episode_number": 12,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/68cf27ee651e2574e3fa7139"
+          }
+        },
+        {
+          "episode_number": 13,
+          "video_links": {
+            "tau-video.xyz": "https://tau-video.xyz/embed/68d851fef4be77412d824c9f"
+          }
+        }
+      ]
+    }
+  ],
+  "id": "7372569921043042304",
+  "firstWatchableEpisode": {
+    "season_number": 1,
+    "episode_number": 1
+  }
+}

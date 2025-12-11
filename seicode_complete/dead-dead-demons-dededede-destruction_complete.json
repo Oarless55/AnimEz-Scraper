@@ -1,0 +1,394 @@
+{
+  "anime": {
+    "title": "DEAD DEAD DEMONS DEDEDEDE DESTRUCTION",
+    "original_title": "DEAD DEAD DEMONS DEDEDEDE DESTRUCTION",
+    "description": "As the world is threatened by the sudden appearance of a mysterious alien mothership, best friends Koyama Kadode and Nakagawa “Ontan” Oran carry on about their high school life. But as they grow up, they face existential questions, learning adulthood’s complexities and that the true threat may not be from above.",
+    "poster_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//ld1UMkzjVsA1midityNjHTAX79v.jpg",
+    "year": 2024,
+    "genres": "Animation / Drama / Sci-Fi & Fantasy / Comedy",
+    "rating": 7.897,
+    "total_episodes": 17,
+    "duration": "24 dakika",
+    "studio": "Production +h., Shogakukan",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2024-05-30",
+    "homepage": "https://www.crunchyroll.com/series/G8DHV7827/dead-dead-demons-dededede-destruction",
+    "tmdb_id": 254987,
+    "mal_id": 58883,
+    "slug": "dead-dead-demons-dededede-destruction"
+  },
+  "episodes": [
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6737ec5be98a6aef43a1614d",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/677be312bfb12caf0a2893cc",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6759ee675f790413917b861f",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 4,
+      "title": "Episode 4",
+      "description": "Episode 4",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6749c7f4418cd8680de8d419",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 5,
+      "title": "Episode 5",
+      "description": "Episode 5",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/674eab6c5f790413917b8552",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 6,
+      "title": "Episode 6",
+      "description": "Episode 6",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6750a91e5f790413917b859d",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 7,
+      "title": "Episode 7",
+      "description": "Episode 7",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/6750ab315f790413917b85a0",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 8,
+      "title": "Episode 8",
+      "description": "Episode 8",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/677c44ddbfb12caf0a2893f1",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 9,
+      "title": "Episode 9",
+      "description": "Episode 9",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/677c45c0bfb12caf0a2893f2",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 10,
+      "title": "Episode 10",
+      "description": "Episode 10",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67af8000b00f138db1d44df7",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 11,
+      "title": "Episode 11",
+      "description": "Episode 11",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67b07136b00f138db1d44e22",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 12,
+      "title": "Episode 12",
+      "description": "Episode 12",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/cbgy3kvd7pht",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/t29f2trk5iqs",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/1maach56dziq",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/10045169601052",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1N_LzfrYFXx_diVhCki1bcIPcPXnJeL-M/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6063142",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "dailymotion",
+          "video_url": "https://dai.ly/x9u9jom",
+          "quality": "1080p",
+          "provider": "DailyMotion",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 13,
+      "title": "Episode 13",
+      "description": "Episode 13",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//45XAw7d5aTu6CK6OC4XQ3ji8s89.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/69262ea9f2904a96d86aea41",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        },
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1L4t9hyVcRB3A82vnhWfhY_Qk9bEcJXQg/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        },
+        {
+          "source_name": "okru",
+          "video_url": "https://ok.ru/videoembed/9783272213023",
+          "quality": "1080p",
+          "provider": "OkRu",
+          "language": "tr"
+        },
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=6065565",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://seicode.rpmvip.com/#dnhm8q",
+          "quality": "1080p",
+          "provider": "seicode.rpmvip.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://sendvid.com/bxfesw44",
+          "quality": "1080p",
+          "provider": "SendVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://voe.sx/e/1wnarprqboep",
+          "quality": "1080p",
+          "provider": "Voe",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "http://vidmoly.me/e/la3rl10poog7",
+          "quality": "1080p",
+          "provider": "Vidmoly",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://short.icu/pMR9eGIUu",
+          "quality": "1080p",
+          "provider": "short.icu",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://hdvid.tv/syedpsb5pc1m.html",
+          "quality": "720p",
+          "provider": "HDVid",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://filemoon.to/d/akjx8ue52wfu",
+          "quality": "1080p",
+          "provider": "filemoon.to",
+          "language": "tr"
+        },
+        {
+          "source_name": "dailymotion",
+          "video_url": "https://geo.dailymotion.com/player.html?video=x9ufo0m",
+          "quality": "1080p",
+          "provider": "www.dailymotion.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "other",
+          "video_url": "https://luluvid.com/e/ozcxe378j97e",
+          "quality": "1080p",
+          "provider": "luluvid.com",
+          "language": "tr"
+        },
+        {
+          "source_name": "mailru",
+          "video_url": "https://my.mail.ru/xmail.ru/seicodesubs/video/_myvideo/137.html",
+          "quality": "1080p",
+          "provider": "MailRu",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:24.920066",
+  "source": "seicode-api"
+}

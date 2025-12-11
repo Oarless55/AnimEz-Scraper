@@ -1,0 +1,325 @@
+{
+  "anime": {
+    "title": "True Beauty",
+    "original_title": "True Beauty",
+    "description": "Once bullied for her looks, Jugyeong transforms herself using the art of makeup. When she joins a new school with a True Beauty goddess competition, offering winners the chance of recruitment by entertainment agencies, she instantly becomes a top candidate! But her new identity is at stake when heartthrob Suho Lee accidentally sees her bare face. Will her elite status be short-lived?",
+    "poster_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//yNQT7fVLhopmytPytN6VVPgrMoX.jpg",
+    "year": 2024,
+    "genres": "Animation / Comedy",
+    "rating": 8.4,
+    "total_episodes": 13,
+    "duration": "19 dakika",
+    "studio": "Studio N, Cocktail Media",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2024-08-07",
+    "homepage": "",
+    "tmdb_id": 239779,
+    "mal_id": 57192,
+    "slug": "true-beauty"
+  },
+  "episodes": [
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/66db2e3d53c408c10cb291e6?vid=679745",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/66bd232248d0b8046dc0623f?vid=671849",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/66bd232248d0b8046dc0623f?vid=671849",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 4,
+      "title": "Episode 4",
+      "description": "Episode 4",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "other",
+          "video_url": "https://animecix.tv/secure/best-video?titleId=11638&episode=4&season=1",
+          "quality": "1080p",
+          "provider": "animecix.tv",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 5,
+      "title": "Episode 5",
+      "description": "Episode 5",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "other",
+          "video_url": "https://animecix.tv/secure/best-video?titleId=11638&episode=5&season=1",
+          "quality": "1080p",
+          "provider": "animecix.tv",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 6,
+      "title": "Episode 6",
+      "description": "Episode 6",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "other",
+          "video_url": "https://animecix.tv/secure/best-video?titleId=11638&episode=6&season=1",
+          "quality": "1080p",
+          "provider": "animecix.tv",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 7,
+      "title": "Episode 7",
+      "description": "Episode 7",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "other",
+          "video_url": "https://animecix.tv/secure/best-video?titleId=11638&episode=7&season=1",
+          "quality": "1080p",
+          "provider": "animecix.tv",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "other",
+          "video_url": "https://animecix.tv/secure/best-video?titleId=11638&episode=2&season=1",
+          "quality": "1080p",
+          "provider": "animecix.tv",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/66db2e3d53c408c10cb291e6?vid=679745",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 2,
+      "title": "Episode 2",
+      "description": "Episode 2",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/66bd232248d0b8046dc0623f?vid=671849",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 8,
+      "title": "Episode 8",
+      "description": "Episode 8",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=5691296",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 9,
+      "title": "Episode 9",
+      "description": "Episode 9",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=5700685",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 9,
+      "title": "Episode 9",
+      "description": "Episode 9",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "sibnet",
+          "video_url": "https://video.sibnet.ru/shell.php?videoid=5700685",
+          "quality": "1080p",
+          "provider": "Sibnet",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 10,
+      "title": "Episode 10",
+      "description": "Episode 10",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": []
+    },
+    {
+      "season_number": 1,
+      "episode_number": 13,
+      "title": "Episode 13",
+      "description": "Episode 13",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67116d1f75d18175dc0e5735?vid=690112",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 11,
+      "title": "Episode 11",
+      "description": "Episode 11",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67116d1f75d18175dc0e5735?vid=690112",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 12,
+      "title": "Episode 12",
+      "description": "Episode 12",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "other",
+          "video_url": "https://animecix.tv/secure/best-video?titleId=11638&episode=12&season=1",
+          "quality": "1080p",
+          "provider": "animecix.tv",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:35.044495",
+  "source": "seicode-api"
+}

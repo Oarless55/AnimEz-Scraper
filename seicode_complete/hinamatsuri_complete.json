@@ -1,0 +1,117 @@
+{
+  "anime": {
+    "title": "Hinamatsuri",
+    "original_title": "Hinamatsuri",
+    "description": "One night, a strange object falls on the head of Nitta, a member of the yakuza. Inside the box is a strange young girl named Hina. She has tremendous supernatural powers, and Nitta finds himself reluctantly taking her in. Her powers can come in handy for his yakuza business, but he also runs the risk of her using them on him! Not to mention, if she doesn't use her powers, she will eventually go berserk and destroy everything around her. Nitta and Hina's strange life together is just beginning...",
+    "poster_url": "https://image.tmdb.org/t/p/original//c6cULnkJ0NoePjcwpH576LrGNdK.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//phrFU1DPna3u8WkbKZi9UH7sQd9.jpg",
+    "year": 2018,
+    "genres": "Animation / Comedy / Sci-Fi & Fantasy",
+    "rating": 8,
+    "total_episodes": 12,
+    "duration": "24 dakika",
+    "studio": "feel., KADOKAWA",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2018-04-06",
+    "homepage": "http://hina-matsuri.net",
+    "tmdb_id": 76758,
+    "mal_id": 36296,
+    "slug": "hinamatsuri"
+  },
+  "episodes": [
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//c6cULnkJ0NoePjcwpH576LrGNdK.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "gdrive",
+          "video_url": "https://drive.google.com/file/d/1EyK_CurBDFCwT6lgzRGaXKzWcPC87W6t/preview",
+          "quality": "1080p",
+          "provider": "GDrive",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 3,
+      "title": "Episode 3",
+      "description": "Episode 3",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//c6cULnkJ0NoePjcwpH576LrGNdK.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67a90d91b00f138db1d44d4d?vid=704795",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 4,
+      "title": "Episode 4",
+      "description": "Episode 4",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//c6cULnkJ0NoePjcwpH576LrGNdK.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67a90cbeb00f138db1d44d4c?vid=704793",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 5,
+      "title": "Episode 5",
+      "description": "Episode 5",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//c6cULnkJ0NoePjcwpH576LrGNdK.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67b24eb1a73821dd0edc8090?vid=705730",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    },
+    {
+      "season_number": 1,
+      "episode_number": 6,
+      "title": "Episode 6",
+      "description": "Episode 6",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//c6cULnkJ0NoePjcwpH576LrGNdK.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/67edc3405eaf06b6b69270e6?vid=713737",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:44.186657",
+  "source": "seicode-api"
+}

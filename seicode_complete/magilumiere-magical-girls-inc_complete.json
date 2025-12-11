@@ -1,0 +1,45 @@
+{
+  "anime": {
+    "title": "Magilumiere Magical Girls Inc.",
+    "original_title": "Magilumiere Magical Girls Inc.",
+    "description": "Magical girls: strong, cool, the ultimate dream job. College student Kana Sakuragi is job hunting - without much luck! One day, she is caught up in an attack by a \"Kaii.\" Fiesty magical girl Hitomi Koshigaya flies to the rescue, and Kana uses her excellent memory to help her take it down. Hired as a magical girl by Magilumiere Magical Girls Inc., Kana takes her first step into the working world!",
+    "poster_url": "https://image.tmdb.org/t/p/original//rmQjrOxAc3kRMG78NuvN3UVVqds.jpg",
+    "background_url": "https://image.tmdb.org/t/p/original//6aicKBDCaK0KRpgd2eqN6aQ7Mak.jpg",
+    "year": 2024,
+    "genres": "Animation / Action & Adventure / Sci-Fi & Fantasy / Comedy",
+    "rating": 6.8,
+    "total_episodes": 12,
+    "duration": "24 dakika",
+    "studio": "J.C.STAFF, MOE",
+    "status": "Unknown",
+    "type": "tv",
+    "release_date": "2024-10-04",
+    "homepage": "https://magilumiere-pr.com/",
+    "tmdb_id": 240576,
+    "mal_id": 57360,
+    "slug": "magilumiere-magical-girls-inc"
+  },
+  "episodes": [
+    {
+      "season_number": 1,
+      "episode_number": 1,
+      "title": "Episode 1",
+      "description": "Episode 1",
+      "thumbnail_url": "https://image.tmdb.org/t/p/original//rmQjrOxAc3kRMG78NuvN3UVVqds.jpg",
+      "release_date": null,
+      "duration": 24,
+      "video_sources": [
+        {
+          "source_name": "tau",
+          "video_url": "https://tau-video.xyz/embed/671bfd57e4a2ae40fb239f27?vid=690913",
+          "quality": "1080p",
+          "provider": "tau-video.xyz",
+          "language": "tr"
+        }
+      ]
+    }
+  ],
+  "fansub_id": 1,
+  "scraped_at": "2025-12-12T00:41:18.871636",
+  "source": "seicode-api"
+}
